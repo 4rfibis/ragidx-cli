@@ -1,0 +1,10 @@
+[project]
+name = 'ragidx-cli'
+version = '0.1.0'
+description = 'SQLite keyword index and top-k lookup for local notes.'
+requires-python = '>=3.10'
+authors = [{ name = 'Claire Mercer' }]
+license = { text = 'MIT' }
+
+[project.scripts]
+ragidx = 'ragidx.cli:main'
